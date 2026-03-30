@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="19_jsp_EL:war exploded" />
+    </artifacts-to-build>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="72ba36a2-63fd-4f8b-b283-02a06c84b1e7" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../17_model2_bmi/src/main/java/com/es/bmi/BmiModel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../17_model2_bmi/src/main/java/com/es/bmi/BmiVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../17_model2_bmi/src/main/webapp/output.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../18_jsp_EL/src/main/java/com/es/_8_jsp_el/M.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../18_jsp_EL/src/main/java/com/es/_8_jsp_el/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../18_jsp_EL/src/main/webapp/output.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_Servlet/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_Servlet/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_Servlet/.settings/.jsdtscope" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_Servlet/.settings/org.eclipse.core.resources.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_Servlet/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_Servlet/.settings/org.eclipse.wst.common.component" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_Servlet/.settings/org.eclipse.wst.common.project.facet.core.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_Servlet/.settings/org.eclipse.wst.jsdt.ui.superType.container" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_Servlet/.settings/org.eclipse.wst.jsdt.ui.superType.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_Servlet/build/classes/com/es/servlet/AA.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_Servlet/build/classes/com/es/servlet/BB.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_Servlet/src/main/java/com/es/servlet/AA.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_Servlet/src/main/java/com/es/servlet/BB.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_Servlet/src/main/webapp/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_Servlet/src/main/webapp/NewFile.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/.settings/.jsdtscope" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/.settings/org.eclipse.core.resources.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/.settings/org.eclipse.wst.common.component" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/.settings/org.eclipse.wst.common.project.facet.core.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/.settings/org.eclipse.wst.jsdt.ui.superType.container" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/.settings/org.eclipse.wst.jsdt.ui.superType.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/build/classes/com/es/servlet/Login.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/build/classes/com/es/servlet/OddEven.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/build/classes/com/es/servlet/Output.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/build/classes/com/es/servlet/Test.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/src/main/java/com/es/servlet/Login.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/src/main/java/com/es/servlet/OddEven.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/src/main/java/com/es/servlet/Output.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/src/main/java/com/es/servlet/Test.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/src/main/webapp/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/src/main/webapp/NewFile.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/src/main/webapp/input.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/src/main/webapp/login.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../02_Server/src/main/webapp/oddEven.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/.settings/.jsdtscope" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/.settings/org.eclipse.core.resources.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/.settings/org.eclipse.wst.common.component" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/.settings/org.eclipse.wst.common.project.facet.core.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/.settings/org.eclipse.wst.jsdt.ui.superType.container" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/.settings/org.eclipse.wst.jsdt.ui.superType.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/build/classes/Calc.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/build/classes/Calc2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/build/classes/CheckBox.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/build/classes/Reg.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/src/main/java/Calc.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/src/main/java/Calc2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/src/main/java/CheckBox.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/src/main/java/Reg.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/src/main/webapp/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/src/main/webapp/calC.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/src/main/webapp/calC2.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/src/main/webapp/checkbox.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/src/main/webapp/reg.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_IO/src/main/webapp/reg.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_InputOutput/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_InputOutput/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_InputOutput/.settings/org.eclipse.core.resources.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../03_InputOutput/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../04_FileUpload/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../04_FileUpload/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../04_FileUpload/.settings/.jsdtscope" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../04_FileUpload/.settings/org.eclipse.core.resources.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../04_FileUpload/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../04_FileUpload/.settings/org.eclipse.wst.common.component" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../04_FileUpload/.settings/org.eclipse.wst.common.project.facet.core.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../04_FileUpload/.settings/org.eclipse.wst.jsdt.ui.superType.container" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../04_FileUpload/.settings/org.eclipse.wst.jsdt.ui.superType.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../04_FileUpload/build/classes/com/es/fileupload/FileUpload.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../04_FileUpload/src/main/java/com/es/fileupload/FileUpload.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../04_FileUpload/src/main/webapp/FileUpload.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../04_FileUpload/src/main/webapp/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/.settings/.jsdtscope" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/.settings/org.eclipse.core.resources.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/.settings/org.eclipse.wst.common.component" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/.settings/org.eclipse.wst.common.project.facet.core.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/.settings/org.eclipse.wst.jsdt.ui.superType.container" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/.settings/org.eclipse.wst.jsdt.ui.superType.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/NewFile.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/NewFile.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/addr_output.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/input.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/login.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/login_output.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/login_output2.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/oddEven.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/oddEven_output.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/oddEven_output2.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/output.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/say_hi.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/sport_output.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/sport_output0.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../05_JSP/src/main/webapp/test.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../06_JSP_Unit/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../06_JSP_Unit/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../06_JSP_Unit/.settings/.jsdtscope" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../06_JSP_Unit/.settings/org.eclipse.core.resources.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../06_JSP_Unit/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../06_JSP_Unit/.settings/org.eclipse.wst.common.component" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../06_JSP_Unit/.settings/org.eclipse.wst.common.project.facet.core.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../06_JSP_Unit/.settings/org.eclipse.wst.jsdt.ui.superType.container" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../06_JSP_Unit/.settings/org.eclipse.wst.jsdt.ui.superType.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../06_JSP_Unit/src/main/webapp/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../06_JSP_Unit/src/main/webapp/result.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../06_JSP_Unit/src/main/webapp/result2.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../06_JSP_Unit/src/main/webapp/test.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../06_JSP_Unit/src/main/webapp/test2.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../08_Reg/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../08_Reg/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../08_Reg/.settings/.jsdtscope" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../08_Reg/.settings/org.eclipse.core.resources.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../08_Reg/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../08_Reg/.settings/org.eclipse.wst.common.component" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../08_Reg/.settings/org.eclipse.wst.common.project.facet.core.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../08_Reg/.settings/org.eclipse.wst.jsdt.ui.superType.container" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../08_Reg/.settings/org.eclipse.wst.jsdt.ui.superType.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../08_Reg/src/main/webapp/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../08_Reg/src/main/webapp/reg.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../08_Reg/src/main/webapp/reg.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../08_Reg/src/main/webapp/reg.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09_BMI/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09_BMI/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09_BMI/.settings/.jsdtscope" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09_BMI/.settings/org.eclipse.core.resources.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09_BMI/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09_BMI/.settings/org.eclipse.wst.common.component" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09_BMI/.settings/org.eclipse.wst.common.project.facet.core.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09_BMI/.settings/org.eclipse.wst.jsdt.ui.superType.container" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09_BMI/.settings/org.eclipse.wst.jsdt.ui.superType.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09_BMI/src/main/webapp/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09_BMI/src/main/webapp/WEB-INF/lib/cos-05Nov2002.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09_BMI/src/main/webapp/bmi.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09_BMI/src/main/webapp/bmi.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../10_PageTrans/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../10_PageTrans/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../10_PageTrans/.settings/.jsdtscope" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../10_PageTrans/.settings/org.eclipse.core.resources.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../10_PageTrans/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../10_PageTrans/.settings/org.eclipse.wst.common.component" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../10_PageTrans/.settings/org.eclipse.wst.common.project.facet.core.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../10_PageTrans/.settings/org.eclipse.wst.jsdt.ui.superType.container" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../10_PageTrans/.settings/org.eclipse.wst.jsdt.ui.superType.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../10_PageTrans/src/main/webapp/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../10_PageTrans/src/main/webapp/first.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../10_PageTrans/src/main/webapp/second.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../10_PageTrans/src/main/webapp/third.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/.settings/.jsdtscope" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/.settings/org.eclipse.core.resources.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/.settings/org.eclipse.wst.common.component" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/.settings/org.eclipse.wst.common.project.facet.core.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/.settings/org.eclipse.wst.jsdt.ui.superType.container" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/.settings/org.eclipse.wst.jsdt.ui.superType.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/build/classes/com/es/model2/C.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/build/classes/com/es/model2/M.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/src/main/java/com/es/model2/C.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/src/main/java/com/es/model2/M.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/src/main/webapp/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/src/main/webapp/v1.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../11_JSP_Model2/src/main/webapp/v2.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/.settings/.jsdtscope" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/.settings/org.eclipse.core.resources.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/.settings/org.eclipse.wst.common.component" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/.settings/org.eclipse.wst.common.project.facet.core.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/.settings/org.eclipse.wst.jsdt.ui.superType.container" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/.settings/org.eclipse.wst.jsdt.ui.superType.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/build/classes/com/es/attr/EXController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/build/classes/com/es/attr/HomeController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/build/classes/com/es/attr/Model.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/build/classes/com/es/attr/Result.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/src/main/java/com/es/attr/EXController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/src/main/java/com/es/attr/HomeController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/src/main/java/com/es/attr/Model.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/src/main/java/com/es/attr/Result.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/src/main/webapp/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/src/main/webapp/input.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/src/main/webapp/output.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/src/main/webapp/output2.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../12_Attr/src/main/webapp/output3.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/.settings/.jsdtscope" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/.settings/org.eclipse.core.resources.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/.settings/org.eclipse.wst.common.component" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/.settings/org.eclipse.wst.common.project.facet.core.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/.settings/org.eclipse.wst.jsdt.ui.superType.container" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/.settings/org.eclipse.wst.jsdt.ui.superType.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/build/classes/com/es/pay/HC.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/build/classes/com/es/pay/Model.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/build/classes/com/es/pay/Result.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/src/main/java/com/es/pay/HC.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/src/main/java/com/es/pay/Model.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/src/main/java/com/es/pay/Result.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/src/main/webapp/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/src/main/webapp/input.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../13_JSP_Model2_Pay/src/main/webapp/output.jsp" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="LogFilters">
+    <option name="FILTER_ERRORS" value="false" />
+    <option name="FILTER_WARNINGS" value="false" />
+    <option name="FILTER_INFO" value="true" />
+    <option name="FILTER_DEBUG" value="true" />
+    <option name="CUSTOM_FILTER" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="3AshgqaU9UTy7vB8wxArHri76hg" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Tomcat Server.Tomcat 9.0.115.executor": "Run",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\es\webws_intellij\19_jsp_EL\src\main\java\com\es\_9_jsp_el\pay" />
+      <recent name="C:\es\webws_intellij\19_jsp_EL\src\main\java\com\es\_9_jsp_el\age" />
+      <recent name="C:\es\webws_intellij\19_jsp_EL\src\main\java\com\es\_9_jsp_el\attr" />
+      <recent name="C:\es\webws_intellij\19_jsp_EL\src\main\webapp\age" />
+      <recent name="C:\es\webws_intellij\19_jsp_EL\src\main\webapp\pay" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationStatuses">
+      <map>
+        <entry key="#com.intellij.j2ee.web.tomcat.TomcatRunConfigurationFactory">
+          <value>
+            <map>
+              <entry key="Tomcat 9.0.115" value="STOPPED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager">
+    <configuration name="Tomcat 9.0.115" type="#com.intellij.j2ee.web.tomcat.TomcatRunConfigurationFactory" factoryName="Local" APPLICATION_SERVER_NAME="Tomcat 9.0.115" ALTERNATIVE_JRE_ENABLED="false">
+      <deployment>
+        <artifact name="19_jsp_EL:war exploded">
+          <settings>
+            <option name="CONTEXT_PATH" value="/19_jsp_EL_war_exploded" />
+          </settings>
+        </artifact>
+      </deployment>
+      <server-settings>
+        <option name="BASE_DIRECTORY_NAME" value="8517885b-1810-4889-abc8-05db2d608c66" />
+      </server-settings>
+      <predefined_log_file enabled="true" id="Tomcat" />
+      <predefined_log_file enabled="true" id="Tomcat Catalina" />
+      <predefined_log_file id="Tomcat Manager" />
+      <predefined_log_file id="Tomcat Host Manager" />
+      <predefined_log_file id="Tomcat Localhost Access" />
+      <ConfigurationWrapper VM_VAR="JAVA_OPTS" RunnerId="Run">
+        <option name="USE_ENV_VARIABLES" value="true" />
+        <STARTUP>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </STARTUP>
+        <SHUTDOWN>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </SHUTDOWN>
+      </ConfigurationWrapper>
+      <method v="2">
+        <option name="Make" enabled="true" />
+        <option name="BuildArtifacts" enabled="true">
+          <artifact name="19_jsp_EL:war exploded" />
+        </option>
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.31033.145" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.31033.145" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="72ba36a2-63fd-4f8b-b283-02a06c84b1e7" name="Changes" comment="" />
+      <created>1773387304950</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1773387304950</updated>
+      <workItem from="1773387306163" duration="2916000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

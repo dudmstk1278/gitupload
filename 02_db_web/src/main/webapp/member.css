@@ -1,0 +1,53 @@
+/* 전체 배경 및 폰트 설정 */
+body {
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    background-color: #f4f7f6;
+    padding: 30px;
+    margin: 0;
+}
+
+/* 멤버 목록을 담는 중앙 정렬 컨테이너 */
+.member-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* 카드 사이의 간격 */
+    max-width: 400px; /* 최대 너비 제한 */
+    margin: 0 auto; /* 화면 중앙 정렬 */
+}
+
+/* 개별 멤버 카드 디자인 */
+.member-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* 부드러운 그림자 효과 */
+    display: flex;
+    justify-content: space-between; /* 이름과 나이를 양끝으로 배치 */
+    align-items: center;
+    transition: transform 0.2s ease; /* 마우스 오버 시 애니메이션 준비 */
+}
+
+/* 마우스 오버 시 카드가 살짝 위로 뜨는 효과 */
+.member-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+
+    background-color: #157aee;
+}
+
+/* 이름 스타일 */
+.member-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+/* 나이 뱃지 스타일 */
+.member-age {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #4a90e2;
+    background-color: #ebf3fc;
+    padding: 6px 14px;
+    border-radius: 20px; /* 둥근 뱃지 형태 */
+}
